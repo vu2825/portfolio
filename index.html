@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vũ — Portfolio</title>
+    <meta
+      name="description"
+      content="Trang giới thiệu cá nhân, kỹ năng An toàn thông tin và danh sách bài tập Web."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#"
+          ><span>Vũ</span><small>InfoSec Student</small></a
+        >
+        <nav class="nav" id="nav">
+          <a href="#about">Giới thiệu</a>
+          <a href="#skills">Kỹ năng</a>
+          <a href="#projects">Bài tập Web</a>
+          <a href="#contact">Liên hệ</a>
+          <button
+            class="btn btn-darkmode"
+            id="darkToggle"
+            aria-label="Chuyển chế độ tối"
+          >
+            🌓
+          </button>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>Xin chào, mình là <span class="accent">Vũ</span> 👋</h1>
+            <p>
+              Sinh viên trường <strong>Đại học Sư phạm Kỹ thuật</strong>. Hiện
+              đang học ngành <strong>An toàn thông tin</strong>. Đây là web tĩnh
+              để mình giới thiệu bản thân, liệt kê kỹ năng và tổng hợp các
+              <em>bài tập Web</em> đã làm. <br>
+              <em>"Hãy theo đuổi  đam mê thành công sẽ theo đuổi bạn".</em>
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="#projects">Xem bài tập</a>
+              <a class="btn btn-secondary" href="#contact">Kết nối</a>
+            </div>
+          </div>
+          <div class="hero-avatar">
+            <!-- Thay ảnh của bạn bằng cách đổi src dưới đây -->
+            <img
+              src="assets/avatar.jpg"
+              alt="Ảnh đại diện của Vũ"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>Giới thiệu</h2>
+          <p>
+            Một vài dòng về bản thân, định hướng nghề nghiệp trong lĩnh vực
+            <strong>An toàn thông tin</strong>, có kinh nghiệm trong việc cấu
+            hình hệ thống mạng và triển khai Windows/Ubuntu server.
+          </p>
+          <ul class="about-list">
+            <li>🎓 Chuyên ngành: An toàn thông tin</li>
+            <li>💻 Quan tâm: Web Security, Network Security, CTF</li>
+            <li>
+              🧪 Lab ảo hóa: VMware, GNS3, Wireshark, Windows Server, Linux
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Kỹ năng</h2>
+          <div class="skills-grid">
+            <div class="skill">
+              <div class="skill-top">
+                <span>Networking (TCP/IP, VLAN, ACL, NAT)</span>
+                <span class="skill-val">80%</span>
+              </div>
+              <div class="bar"><span style="width: 80%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top">
+                <span>Web (HTML/CSS/JS, HTTP, Cookie, Session)</span>
+                <span class="skill-val">65%</span>
+              </div>
+              <div class="bar"><span style="width: 65%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top">
+                <span>Linux & Tools (Bash, Git, Docker)</span>
+                <span class="skill-val">70%</span>
+              </div>
+              <div class="bar"><span style="width: 70%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top">
+                <span>Security (OWASP, Burp Suite, Wireshark)</span>
+                <span class="skill-val">65%</span>
+              </div>
+              <div class="bar"><span style="width: 65%"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Bài tập</h2>
+          <div class="assign-grid">
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 1 (21/8)</h3>
+              <ul class="assign-links">
+                <li><a href="https://vuhoangvu.odoo.com/">BTVN</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 2 (22/8)</h3>
+              <ul class="assign-links">
+                <li><a href="https://vu-demoweb.onrender.com/">BTVN</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 3 (28/8)</h3>
+              <ul class="assign-links">
+                <li><a href="https://survey-x0vn.onrender.com/">BTVN</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 4 (29/8)</h3>
+              <ul class="assign-links">
+                <li><a href="https://vuhvu-ch5-1.onrender.com/">BTVN 5_1</a></li>
+              </ul>
+              <ul class="assign-links">
+                <li><a href="https://vuhvu-ch5-2.onrender.com/">BTVN 5_2</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 5 (4/9)</h3>
+              <ul class="assign-links">
+                <li><a href="https://ch6-1.onrender.com/">BTVN 6_1</a></li>
+                <li><a href="https://ch6-2.onrender.com/">Bài 6_2</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 6 (5/9)</h3>
+              <ul class="assign-links">
+                <li><a href="https://ch8-a7vy.onrender.com/">BTVN 8</a></li>
+                <li><a href="https://ch9-1.onrender.com/">BTVN 9_1</a></li>
+                <li><a href="https://ch9-2-ex.onrender.com/">BTVN 9_2</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 7</h3>
+              <ul class="assign-links">
+                <li><a href="https://ch7-1-vuvh.onrender.com/">BTVN 7_1</a></li>
+                <li><a href="https://ch7-2-vuvh.onrender.com/">BTVN 7_2</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 8</h3>
+              <ul class="assign-links">
+                <li><a href="https://ch12-1-vuvh.onrender.com/">BTVN 12_1</a></li>
+                <li><a href="https://ch12-2-vuvh.onrender.com/">BTVN 12_2</a></li>
+              </ul>
+            </article>
+
+            <article class="assign-card">
+              <h3>🗂️ Bài tập 9</h3>
+              <ul class="assign-links">
+                <li><a href="https://ch13-1-ex1-email.onrender.com/">BTVN 13_1</a></li>
+                <li><a href="https://ch13-2-ex2-useradmin.onrender.com/">BTVN 13_2</a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Liên hệ</h2>
+          <div class="contact-grid">
+            <div>
+              <p>
+                Muốn hợp tác hoặc hỏi bài? Hãy liên hệ mình qua các kênh sau:
+              </p>
+              <ul class="contact-list">
+                <li>
+                  📧 Email:
+                  <a href="https://mail.google.com/mail/u/0/#inbox"
+                    >hoangvu2f5@gmail.com</a
+                  >
+                </li>
+                <li>
+                  🐙 GitHub:
+                  <a
+                    href="https://github.com/vu2825"
+                    target="_blank"
+                    rel="noopener"
+                    >github.com/vu2825</a
+                  >
+                </li>
+                <li>
+                  💼 LinkedIn:
+                  <a
+                    href="https://www.linkedin.com/in/v%C5%A9-ho%C3%A0ng-v%C5%A9-b70955284/"
+                    >LinkedIn Profile</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <form class="contact-form" netlify>
+              <input type="hidden" name="form-name" value="contact" />
+              <label
+                >Họ và tên
+                <input
+                  name="name"
+                  type="text"
+                  placeholder="Nhập tên..."
+                  required
+                />
+              </label>
+              <label
+                >Email
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </label>
+              <label
+                >Lời nhắn
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Nội dung liên hệ..."
+                ></textarea>
+              </label>
+              <button class="btn" type="submit">Gửi</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="y"></span> Vũ — Built for GitHub Pages.
+          <a href="#" id="top">Lên đầu trang ↑</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
